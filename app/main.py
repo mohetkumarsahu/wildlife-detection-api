@@ -37,7 +37,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173",
+        "https://wildlife-detection-frontend.vercel.app",
+        "https://wildlife-detection-frontend-ovhzf9du5-mohet89089-1333s-projects.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["*"],
