@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Git and system files
+.git/
+.DS_Store
+
+# Runtime data: do not commit
+uploads/*
+!uploads/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+storage_test/
+server.log
+*.log
+
+# Model directory: include only required trained models
+models/*
+!models/wildlife_detector.pt
+!models/wildlife_segmenter.pt
+
+# Registry: include only required checkpoint files
+data/registry/*
+!data/registry/animal_registry.json
+!data/registry/animal_embeddings.npz
+!data/registry/project_config.json
+!data/registry/.gitkeep

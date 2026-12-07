@@ -1,0 +1,9 @@
+{
+    "saved_at": "2026-12-06T06:16:27.477513",
+    "device": "cpu",
+    "detector": "/content/drive/MyDrive/Wildlife_3Class_New/uploaded_models/best_run1.pt",
+    "segmenter": "/content/drive/MyDrive/Wildlife_3Class_New/checkpoints/yolov8_segmentation/wildlife_3class_yolov8m_seg/weights/best.pt",
+    "dino_model": "facebookresearch/dinov2:dinov2_vitb14",
+    "embedding_dimension": 768,
+    "similarity_threshold": 0.85
+}
